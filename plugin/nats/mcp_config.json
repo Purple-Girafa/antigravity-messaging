@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "nats": {
+      "command": "./scripts/run-nats-mcp.sh",
+      "env": {
+        "NATS_SESSION_NAME": "antigravity"
+      }
+    }
+  }
+}

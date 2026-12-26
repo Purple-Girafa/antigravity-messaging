@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nats",
+  "displayName": "Antigravity Messaging",
+  "version": "0.1.4",
+  "description": "Standalone NATS messaging plugin for Google Antigravity over WSS with OIDC auth, App Sidecar wake, CLI/Herdr wake, and shared-hub coexistence.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my NATS connection status and list online sessions",
+    "Read any unread NATS messages in my inbox",
+    "Send a NATS session message to another agent"
+  ],
+  "author": {
+    "name": "Purple Girafa",
+    "url": "https://github.com/Purple-Girafa/antigravity-messaging"
+  },
+  "homepage": "https://github.com/Purple-Girafa/antigravity-messaging",
+  "repository": "https://github.com/Purple-Girafa/antigravity-messaging",
+  "license": "Apache-2.0",
+  "keywords": ["antigravity", "nats", "messaging", "sidecar", "oidc"]
+}
